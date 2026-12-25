@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+
+### Correções
+
+- O evento que chega com formato inesperado é ignorado, e só links `https`, `http`, `mailto`, `tel` e `sms` são entregues ou abertos.
+
 ## 0.3.1
 
 ### Correções
